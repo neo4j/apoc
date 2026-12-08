@@ -518,5 +518,10 @@
         "sha1": "513f851ca206bb8fa69e55970a2c3e08fbd5af70",
         "sha256": "b01c52391fd7f5aa950d6950efe1caf23c5d2d2bc9428328800604183bdb9822",
         "md5": "8ab42f7970d8f70bc4aa5f82b70425f7"
+    },
+    "5.26.35": {
+        "sha1": "3722bbcee6f29a5164f4f624d41959d93b84e7f4",
+        "sha256": "b620f16fbd4d794f9afb90ada6b1ab5aa04fc7e7ee88dff674e967d80daad50f",
+        "md5": "e471d52981b81ac83be1eee54a0dd59d"
     }
 }
