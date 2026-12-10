@@ -523,5 +523,10 @@
         "sha1": "3722bbcee6f29a5164f4f624d41959d93b84e7f4",
         "sha256": "b620f16fbd4d794f9afb90ada6b1ab5aa04fc7e7ee88dff674e967d80daad50f",
         "md5": "e471d52981b81ac83be1eee54a0dd59d"
+    },
+    "2026.11.0": {
+        "sha1": "b8ba580b5f96737436b8ffabce2cee59b480e6fb",
+        "sha256": "dda9c01a501e631fede9e5dc8abf4acab8b1a99955e65ac7fbec93ae4f26071f",
+        "md5": "c7ccc336709c161d20d276f953bb186f"
     }
 }
